@@ -1,0 +1,148 @@
+[
+  {
+    "id": "rec_001",
+    "name": "Customer Support API",
+    "description": "REST API for managing customer support tickets and communications",
+    "category": "API",
+    "tags": ["api", "customer-support", "tickets", "rest"],
+    "data": {
+      "endpoint": "https://api.example.com/support",
+      "version": "v2",
+      "authentication": "bearer_token"
+    },
+    "createdAt": "2024-01-15T10:30:00.000Z",
+    "updatedAt": "2024-02-01T14:20:00.000Z"
+  },
+  {
+    "id": "rec_002",
+    "name": "User Authentication Service",
+    "description": "OAuth2 and JWT-based authentication service for user management",
+    "category": "Security",
+    "tags": ["auth", "oauth2", "jwt", "security", "users"],
+    "data": {
+      "provider": "internal",
+      "supported_flows": ["authorization_code", "client_credentials"],
+      "token_expiry": "3600s"
+    },
+    "createdAt": "2024-01-10T09:15:00.000Z",
+    "updatedAt": "2024-02-10T16:45:00.000Z"
+  },
+  {
+    "id": "rec_003",
+    "name": "Payment Gateway Integration",
+    "description": "Secure payment processing integration with multiple payment providers",
+    "category": "Financial",
+    "tags": ["payment", "gateway", "stripe", "paypal", "financial"],
+    "data": {
+      "providers": ["stripe", "paypal", "square"],
+      "currencies": ["USD", "EUR", "GBP"],
+      "features": ["refunds", "subscriptions", "webhooks"]
+    },
+    "createdAt": "2024-01-20T11:00:00.000Z",
+    "updatedAt": "2024-02-15T13:30:00.000Z"
+  },
+  {
+    "id": "rec_004",
+    "name": "Email Notification System",
+    "description": "Automated email notification system with template management",
+    "category": "Communication",
+    "tags": ["email", "notifications", "templates", "automation"],
+    "data": {
+      "provider": "sendgrid",
+      "template_engine": "handlebars",
+      "delivery_tracking": true,
+      "bounce_handling": true
+    },
+    "createdAt": "2024-01-25T08:45:00.000Z",
+    "updatedAt": "2024-02-05T10:20:00.000Z"
+  },
+  {
+    "id": "rec_005",
+    "name": "File Storage Service",
+    "description": "Cloud-based file storage and retrieval service with CDN integration",
+    "category": "Storage",
+    "tags": ["storage", "files", "cloud", "cdn", "aws-s3"],
+    "data": {
+      "provider": "aws_s3",
+      "cdn_enabled": true,
+      "encryption": "AES-256",
+      "backup_retention": "90_days"
+    },
+    "createdAt": "2024-01-12T15:20:00.000Z",
+    "updatedAt": "2024-02-20T09:10:00.000Z"
+  },
+  {
+    "id": "rec_006",
+    "name": "Analytics Dashboard API",
+    "description": "Real-time analytics and reporting API for business intelligence",
+    "category": "Analytics",
+    "tags": ["analytics", "dashboard", "reporting", "bi", "metrics"],
+    "data": {
+      "data_sources": ["postgres", "redis", "elasticsearch"],
+      "update_frequency": "real_time",
+      "export_formats": ["json", "csv", "pdf"]
+    },
+    "createdAt": "2024-01-08T12:30:00.000Z",
+    "updatedAt": "2024-02-18T11:15:00.000Z"
+  },
+  {
+    "id": "rec_007",
+    "name": "Content Management System",
+    "description": "Headless CMS for managing dynamic content across multiple channels",
+    "category": "Content",
+    "tags": ["cms", "content", "headless", "api", "publishing"],
+    "data": {
+      "content_types": ["articles", "pages", "media", "forms"],
+      "versioning": true,
+      "workflow": "review_approval",
+      "api_type": "graphql"
+    },
+    "createdAt": "2024-01-05T14:45:00.000Z",
+    "updatedAt": "2024-02-12T16:30:00.000Z"
+  },
+  {
+    "id": "rec_008",
+    "name": "Rate Limiting Service",
+    "description": "Distributed rate limiting service with Redis backend",
+    "category": "Security",
+    "tags": ["rate-limiting", "security", "redis", "distributed", "throttling"],
+    "data": {
+      "backend": "redis",
+      "algorithms": ["token_bucket", "sliding_window"],
+      "clustering": true,
+      "monitoring": "prometheus"
+    },
+    "createdAt": "2024-01-18T10:00:00.000Z",
+    "updatedAt": "2024-02-08T14:50:00.000Z"
+  },
+  {
+    "id": "rec_009",
+    "name": "Search Engine Integration",
+    "description": "Full-text search integration with Elasticsearch for advanced querying",
+    "category": "Search",
+    "tags": ["search", "elasticsearch", "full-text", "indexing", "queries"],
+    "data": {
+      "engine": "elasticsearch",
+      "version": "8.x",
+      "features": ["fuzzy_search", "faceting", "autocomplete"],
+      "languages": ["en", "es", "fr", "de"]
+    },
+    "createdAt": "2024-01-22T13:15:00.000Z",
+    "updatedAt": "2024-02-25T15:40:00.000Z"
+  },
+  {
+    "id": "rec_010",
+    "name": "Webhook Management System",
+    "description": "Secure webhook delivery system with retry logic and signature verification",
+    "category": "Integration",
+    "tags": ["webhooks", "integration", "delivery", "signatures", "retry"],
+    "data": {
+      "signature_method": "hmac_sha256",
+      "retry_attempts": 5,
+      "retry_backoff": "exponential",
+      "timeout": "30s"
+    },
+    "createdAt": "2024-01-30T16:25:00.000Z",
+    "updatedAt": "2024-02-22T12:05:00.000Z"
+  }
+]

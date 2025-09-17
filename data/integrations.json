@@ -1,0 +1,45 @@
+[
+  {
+    "id": "8dc64a07-6e43-4887-ae54-4b6297f5ecf8",
+    "name": "Test Webhook",
+    "type": "webhook",
+    "config": {
+      "url": "https://example.com/webhook",
+      "method": "POST"
+    },
+    "createdAt": "2025-09-16T08:11:05.710Z",
+    "updatedAt": "2025-09-16T08:11:05.710Z",
+    "userId": "demo-user"
+  },
+  {
+    "id": "9aaffab6-6092-446a-891b-8411de71510b",
+    "name": "Demo Webhook",
+    "type": "webhook",
+    "config": {
+      "url": "https://httpbin.org/post",
+      "method": "POST",
+      "headers": {
+        "Content-Type": "application/json"
+      }
+    },
+    "createdAt": "2025-09-17T17:19:26.872Z",
+    "updatedAt": "2025-09-17T17:19:26.872Z",
+    "userId": "demo-user"
+  },
+  {
+    "id": "1217caec-f63d-4875-8ff1-03538581c73c",
+    "name": "Database Connection",
+    "type": "database",
+    "config": {
+      "connectionString": "postgresql://user:pass@localhost:5432/mydb",
+      "pool": {
+        "min": 2,
+        "max": 10
+      },
+      "ssl": true
+    },
+    "createdAt": "2025-09-17T17:21:20.869Z",
+    "updatedAt": "2025-09-17T17:21:20.869Z",
+    "userId": "test-user"
+  }
+]
